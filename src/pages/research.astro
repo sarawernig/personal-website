@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site.js';
+---
+<Base title="Research" description="Research at the intersection of bioinformatics, experimental molecular biology, biostatistics and clinical trial design in childhood cancer.">
+  <section class="page-head"><div class="wrap"><h1>Research</h1></div></section>
+  <section class="section">
+    <div class="wrap">
+      <p class="lead">{site.identity}</p>
+      <p>{site.intro}</p>
+
+      <h2>Four disciplines</h2>
+      <div class="tiles">
+        {site.disciplines.map((d) => (
+          <div class={`tile ${d.tile}`}><h3>{d.name}</h3><p>{d.detail}</p></div>
+        ))}
+      </div>
+
+      <h2>Mentorship</h2>
+      <p>Co-supervision of two PhD students.</p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .lead { font-family: var(--serif); font-size: 24px; line-height: 1.35; margin: 0 0 20px; }
+</style>

@@ -1,0 +1,74 @@
+[
+  {
+    "pmid": "43120063",
+    "title": "Disruption of the ALCAM-CD6 signaling axis restores NK cell-mediated cytotoxicity in ATRX-deleted neuroblastoma.",
+    "authors": "Rados M, Wernig-Zorc S, Bozsaky E, Prakash C, Abele M, Buri MC, Humhal-Zeller V, Neuwirth I, David FO, Bos M, Putz EM, Herndler-Brandstetter D, Halbritter F, Fetahu IS, Taschner-Mandl S",
+    "journal": "Cell Mol Immunol",
+    "date": "2026 Dec 2",
+    "year": "2026",
+    "doi": "10.1038/s41423-026-01476-x"
+  },
+  {
+    "pmid": "38959309",
+    "title": "nucMACC: An MNase-seq pipeline to identify structurally altered nucleosomes in the genome.",
+    "authors": "Wernig-Zorc S, Kugler F, Schmutterer L, Räß P, Hausmann C, Holzinger S, Längst G, Schwartz U",
+    "journal": "Sci Adv",
+    "date": "2024 Jul 5",
+    "year": "2024",
+    "doi": "10.1126/sciadv.adm9740"
+  },
+  {
+    "pmid": "38791553",
+    "title": "The Long Non-Coding RNA MALAT1 Modulates NR4A1 Expression through a Downstream Regulatory Element in Specific Cancer Cell Types.",
+    "authors": "Wernig-Zorc S, Schwartz U, Martínez-Rodríguez P, Inalef J, Pavicic F, Ehrenfeld P, Längst G, Maldonado R",
+    "journal": "Int J Mol Sci",
+    "date": "2024 May 18",
+    "year": "2024",
+    "doi": "10.3390/ijms25105515"
+  },
+  {
+    "pmid": "38702304",
+    "title": "A human neural crest model reveals the developmental impact of neuroblastoma-associated chromosomal aberrations.",
+    "authors": "Saldana-Guerrero IM, Montano-Gutierrez LF, Boswell K, Hafemeister C, Poon E, Shaw LE, Stavish D, Lea RA, Wernig-Zorc S, Bozsaky E, Fetahu IS, Zoescher P, Pötschger U, Bernkopf M, Wenninger-Weinzierl A, Sturtzel C, Souilhol C, Tarelli S, Shoeb MR, Bozatzi P, Rados M, Guarini M, Buri MC, Weninger W, Putz EM, Huang M, Ladenstein R, Andrews PW, Barbaric I, Cresswell GD, Bryant HE, Distel M, Chesler L, Taschner-Mandl S, Farlik M, Tsakiridis A, Halbritter F",
+    "journal": "Nat Commun",
+    "date": "2024 May 3",
+    "year": "2024",
+    "doi": "10.1038/s41467-024-47945-7"
+  },
+  {
+    "pmid": "34193254",
+    "title": "Altered hypothalamic DNA methylation and stress-induced hyperactivity following early life stress.",
+    "authors": "Fitzgerald E, Sinton MC, Wernig-Zorc S, Morton NM, Holmes MC, Boardman JP, Drake AJ",
+    "journal": "Epigenetics Chromatin",
+    "date": "2021 Jun 30",
+    "year": "2021",
+    "doi": "10.1186/s13072-021-00405-8"
+  },
+  {
+    "pmid": "33409477",
+    "title": "A human pluripotent stem cell model for the analysis of metabolic dysfunction in hepatic steatosis.",
+    "authors": "Sinton MC, Meseguer-Ripolles J, Lucendo-Villarin B, Wernig-Zorc S, Thomson JP, Carter RN, Lyall MJ, Walker PD, Thakker A, Meehan RR, Lavery GG, Morton NM, Ludwig C, Tennant DA, Hay DC, Drake AJ",
+    "journal": "iScience",
+    "date": "2021 Jan 22",
+    "year": "2021",
+    "doi": "10.1016/j.isci.2020.101931"
+  },
+  {
+    "pmid": "30616658",
+    "title": "Global distribution of DNA hydroxymethylation and DNA methylation in chronic lymphocytic leukemia.",
+    "authors": "Wernig-Zorc S, Yadav MP, Kopparapu PK, Bemark M, Kristjansdottir HL, Andersson PO, Kanduri C, Kanduri M",
+    "journal": "Epigenetics Chromatin",
+    "date": "2019 Jan 7",
+    "year": "2019",
+    "doi": "10.1186/s13072-018-0252-7"
+  },
+  {
+    "pmid": "29533783",
+    "title": "Sense-Antisense lncRNA Pair Encoded by Locus 6p22.3 Determines Neuroblastoma Susceptibility via the USP36-CHD7-SOX9 Regulatory Axis.",
+    "authors": "Mondal T, Juvvuna PK, Kirkeby A, Mitra S, Kosalai ST, Traxler L, Hertwig F, Wernig-Zorc S, Miranda C, Deland L, Volland R, Bartenhagen C, Bartsch D, Bandaru S, Engesser A, Subhash S, Martinsson T, Carén H, Akyürek LM, Kurian L, Kanduri M, Huarte M, Kogner P, Fischer M, Kanduri C",
+    "journal": "Cancer Cell",
+    "date": "2018 Mar 12",
+    "year": "2018",
+    "doi": "10.1016/j.ccell.2018.01.020"
+  }
+]

@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site.js';
+
+const heights = [28,20,50,76,56,24,18,22,40,66,86,62,32,16,20,18,34,54,38,20,14,28,60,80,52,22,16];
+---
+<Base>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">{site.role}</p>
+      <h1>{site.tagline}</h1>
+      <p class="lead">{site.summary}</p>
+    </div>
+    <div class="wrap">
+      <svg viewBox="0 0 340 90" role="img" aria-label="Decorative ATAC-seq style signal track">
+        <g fill="#5dcaa5">
+          {heights.map((h, i) => <rect x={6 + i * 12} y={90 - h} width="6" height={h} />)}
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <section class="identity">
+    <div class="wrap">
+      <p class="eyebrow">In one sentence</p>
+      <p class="big">{site.identity}</p>
+      <p class="sub">{site.intro}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Four disciplines, one question</h2>
+      <div class="tiles">
+        {site.disciplines.map((d) => (
+          <div class={`tile ${d.tile}`}><h3>{d.name}</h3><p>{d.short}</p></div>
+        ))}
+      </div>
+      <p class="more"><a href="/research">See how they connect in my research</a></p>
+    </div>
+  </section>
+</Base>

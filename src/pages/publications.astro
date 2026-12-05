@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import pubs from '../data/publications.json';
+
+import inPressAll from '../data/in-press.json';
+
+// Hide an in-press entry once the same title shows up in the PubMed list.
+const norm = (t) => t.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 40);
+const inPress = inPressAll.filter((e) => !pubs.some((p) => norm(p.title) === norm(e.title)));
+const years = [...new Set(pubs.map((p) => p.year))];
+---
+<Base title="Publications" description="Publications by Sara Wernig-Zorc, updated automatically from PubMed.">
+  <section class="page-head"><div class="wrap"><h1>Publications</h1></div></section>
+  <section class="section">
+    <div class="wrap">
+      {pubs.length === 0 && inPress.length === 0 && <div class="note">No publications loaded yet.</div>}
+      {inPress.length > 0 && (
+        <>
+          <h2>In press</h2>
+          <ul class="pubs">
+            {inPress.map((e) => (
+              <li>
+                <strong>{e.title}</strong><br />
+                <span class="authors">{e.authors}</span><br />
+                <span class="journal">{e.journal} · {e.status}</span>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      {years.map((year) => (
+        <h2>{year}</h2>
+        <ul class="pubs">
+          {pubs.filter((p) => p.year === year).map((p) => (
+            <li>
+              <a href={`https://pubmed.ncbi.nlm.nih.gov/${p.pmid}/`}><strong set:html={p.title} /></a><br />
+              <span class="authors">{p.authors}</span><br />
+              <span class="journal">{p.journal}{p.doi && <> · <a href={`https://doi.org/${p.doi}`}>DOI</a></>}</span>
+            </li>
+          ))}
+        </ul>
+      ))}
+    </div>
+  </section>
+</Base>
+
+<style>
+  .pubs { list-style: none; padding: 0; margin: 0 0 32px; }
+  .pubs li { padding: 14px 0; border-bottom: 1px solid #e4e2f5; }
+  .authors { font-size: 14px; color: #555; }
+  .journal { font-size: 13px; color: #534ab7; }
+</style>
