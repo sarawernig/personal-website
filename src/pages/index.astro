@@ -2,7 +2,8 @@
 import Base from '../layouts/Base.astro';
 import { site } from '../data/site.js';
 
-const heights = [28,20,50,76,56,24,18,22,40,66,86,62,32,16,20,18,34,54,38,20,14,28,60,80,52,22,16];
+// Accessibility signal under the gene: peaks at the open promoter (index 12 to 18).
+const signal = [6,9,5,8,7,10,6,8,5,9,7,6,18,30,44,52,40,28,16,9,7,6,14,22,12,8,6,9,7,5,8,6,9,7];
 ---
 <Base>
   <section class="hero">
@@ -12,9 +13,50 @@ const heights = [28,20,50,76,56,24,18,22,40,66,86,62,32,16,20,18,34,54,38,20,14,
       <p class="lead">{site.summary}</p>
     </div>
     <div class="wrap">
-      <svg viewBox="0 0 340 90" role="img" aria-label="Decorative ATAC-seq style signal track">
-        <g fill="#5dcaa5">
-          {heights.map((h, i) => <rect x={6 + i * 12} y={90 - h} width="6" height={h} />)}
+      <svg viewBox="0 0 360 175" role="img" aria-labelledby="chromatin-title chromatin-desc">
+        <title id="chromatin-title">Chromatin diagram</title>
+        <desc id="chromatin-desc">DNA wrapped around nucleosomes, methyl marks on DNA, an open promoter with RNA polymerase producing a transcript, one unstable nucleosome, and an accessibility signal below.</desc>
+        <line x1="8" y1="70" x2="352" y2="70" stroke="#8fd3c8" stroke-width="2" />
+        <g fill="#9a8cff">
+          {[30, 70, 110, 255, 295, 335].map((x) => <circle cx={x} cy="70" r="11" />)}
+        </g>
+        <g fill="none" stroke="#c9c0ff" stroke-width="2">
+          {[30, 70, 110, 255, 295, 335].map((x) => <circle cx={x} cy="70" r="15" />)}
+        </g>
+        <g fill="none" stroke="#9a8cff" stroke-width="2" stroke-dasharray="3 3">
+          <circle cx="218" cy="68" r="11" />
+          <circle cx="218" cy="68" r="15" stroke="#c9c0ff" />
+        </g>
+        <g stroke="#ff8a6b" stroke-width="1.5">
+          {[50, 90, 236, 276].map((x) => <line x1={x} y1="70" x2={x} y2="56" />)}
+        </g>
+        <g fill="#ff8a6b">
+          {[50, 90, 236, 276].map((x) => <circle cx={x} cy="53" r="4" />)}
+        </g>
+        <g fill="none" stroke="#ff8a6b" stroke-width="1.5">
+          {[145, 165, 185].map((x) => <line x1={x} y1="70" x2={x} y2="58" />)}
+          {[145, 165, 185].map((x) => <circle cx={x} cy="55" r="3.5" />)}
+        </g>
+        <path d="M150 70 V38 H172" fill="none" stroke="#f4fbf9" stroke-width="2" />
+        <path d="M170 33 L178 38 L170 43 Z" fill="#f4fbf9" />
+        <ellipse cx="200" cy="85" rx="11" ry="8" fill="#f2a65a" />
+        <path d="M205 79 q8 -22 18 -8 t18 -8 t18 -8 t18 -8 t18 -8" fill="none" stroke="#f2a65a" stroke-width="2" />
+        <g>
+          {signal.map((v, i) => (
+            <rect
+              x={10 + i * 10}
+              y={142 - v * 0.9}
+              width="6"
+              height={v * 0.9}
+              fill={i >= 12 && i <= 18 ? '#c9c0ff' : '#9a8cff'}
+            />
+          ))}
+        </g>
+        <g font-size="11" fill="#b7e3dc">
+          <circle cx="14" cy="164" r="4" fill="#9a8cff" /><text x="22" y="168">nucleosome</text>
+          <circle cx="96" cy="164" r="4" fill="#ff8a6b" /><text x="104" y="168">methylated DNA</text>
+          <circle cx="204" cy="164" r="4" fill="#f2a65a" /><text x="212" y="168">transcription</text>
+          <rect x="288" y="160" width="8" height="8" fill="#c9c0ff" /><text x="300" y="168">open</text>
         </g>
       </svg>
     </div>

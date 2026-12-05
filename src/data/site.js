@@ -14,28 +14,28 @@ export const site = {
   disciplines: [
     {
       name: 'Bioinformatics',
-      tile: 't-purple',
+      tile: 't-teal',
       short: 'Single-cell and epigenomic analysis of patient samples, and the nucMACC pipeline.',
       detail:
         'Single cell analysis of RNA expression and chromatin accessibility, DNA methylation analysis of patient tumor samples, and development of the nucMACC pipeline for structurally altered nucleosomes. Work in R, Python and bash.',
     },
     {
       name: 'Experimental molecular biology',
-      tile: 't-teal',
+      tile: 't-purple',
       short: 'Stem cell work, NGS library preparation, gene editing and core assays.',
       detail:
         'Stem cell work, NGS library preparation, gene editing including CRISPR, and core assays such as qPCR, Western blot and flow cytometry.',
     },
     {
       name: 'Biostatistics',
-      tile: 't-pink',
+      tile: 't-amber',
       short: 'Mixed-effects models and careful control of multiple testing.',
       detail:
         'Statistical modelling of repeated and clustered measurements with linear mixed-effects models, and control of multiplicity in group comparisons.',
     },
     {
       name: 'Clinical trial design',
-      tile: 't-amber',
+      tile: 't-coral',
       short: 'Trained in phase 1 to 3 trial design, from a lab question to clinical benefit.',
       detail:
         'Trained in phase 1 to 3 clinical trial design, with a certificate in clinical trial study design and statistical analysis (Harvard Medical School), a course in clinical research in pediatric oncology, SIOPEN membership, and analysis of samples collected within a SIOPEN clinical trial.',
