@@ -5,7 +5,7 @@ export const site = {
   summary:
     'At the intersection of bioinformatics, experimental molecular biology, biostatistics and clinical trial design.',
   identity:
-    'I study how chromatin state shapes the way cells respond to their environment, in development and childhood cancer.',
+    'I study how chromatin state shapes the way cells respond to their environment, with a focus on development and pediatric cancer.',
   intro:
     'My work sits where bioinformatics, experimental molecular biology, biostatistics and clinical trial design meet. I build computational methods, such as the nucMACC pipeline for finding structurally altered nucleosomes, and test questions at the bench. I analyze patient data in close collaboration with clinicians in Vienna, with rigorous statistics, so that questions from the lab can reach the clinic.',
   // Shown as plain text, not a mailto link, to avoid spam scrapers.
@@ -22,9 +22,9 @@ export const site = {
     {
       name: 'Experimental molecular biology',
       tile: 't-purple',
-      short: 'Stem cell work, NGS library preparation, gene editing and core assays.',
+      short: 'Stem cell work, NGS library preparation, CRISPR gene editing and functional assays in cancer cells.',
       detail:
-        'Stem cell work, NGS library preparation, gene editing including CRISPR, and core assays such as qPCR, Western blot and flow cytometry.',
+        'Stem cell work, NGS library preparation, gene editing including CRISPR, molecular assays such as qPCR, Western blot and flow cytometry, and functional assays in cancer cells (scratch, migration, invasion, sphere and colony formation, proliferation and viability).',
     },
     {
       name: 'Biostatistics',

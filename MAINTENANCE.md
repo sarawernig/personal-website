@@ -12,7 +12,7 @@ Notes for the site owner and for anyone (including an AI assistant) who edits th
 ## Where to edit
 
 - Name, title, one-sentence research line, intro paragraph, the four discipline tiles, footer links, email: `src/data/site.js`
-- Research page: `src/pages/research.astro` (reads from `site.js`)
+- Research content (four disciplines, mentorship) lives on the Home page, `src/pages/index.astro`, and reads from `site.js`. `/research` redirects to the home page.
 - CV page: `src/pages/cv.astro` (all entries are lists at the top of the file)
 - Colors and layout: `src/styles/global.css`
 - Page titles, link previews and search-engine metadata: `src/layouts/Base.astro`

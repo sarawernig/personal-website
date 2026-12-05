@@ -16,8 +16,9 @@ const person = {
   knowsAbout: ['Bioinformatics', 'Experimental molecular biology', 'Biostatistics', 'Clinical trial design', 'Neuroblastoma', 'Epigenetics', 'Chromatin accessibility', 'Single-cell sequencing'],
   sameAs: links.map(([, url]) => url),
 };
+const here = Astro.url.pathname.replace(/\/$/, '') || '/';
 const nav = [
-  ['Research', '/research'],
+  ['Home', '/'],
   ['Publications', '/publications'],
   ['CV', '/cv'],
 ];
@@ -40,7 +41,9 @@ const nav = [
       <div class="wrap">
         <a class="brand" href="/">{site.name}</a>
         <nav>
-          {nav.map(([label, href]) => <a href={href}>{label}</a>)}
+          {nav.map(([label, href]) => (
+            <a href={href} class={href === here ? 'active' : ''} aria-current={href === here ? 'page' : undefined}>{label}</a>
+          ))}
         </nav>
       </div>
     </header>
