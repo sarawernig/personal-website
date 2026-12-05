@@ -29,7 +29,7 @@ Notes for the site owner and for anyone (including an AI assistant) who edits th
 - The email appears as plain text with "(at)" and no link, on purpose, to avoid spam.
 - The phone number and grant numbers are not on the site.
 - No patient numbers or other study details are shown for the MapMet analysis.
-- The home page headline "Reading the epigenome of childhood cancer" was kept on purpose.
+- The home page headline "Reading the epigenome of pediatric cancer" was kept on purpose (changed from "childhood cancer" to match the one-sentence statement).
 - Fonts: Manrope was chosen. Space Grotesk was the runner-up. Serif pairings (Fraunces, DM Serif Display) were rejected.
 - The CV title for the current role is "Computational Scientist | Senior Postdoctoral Researcher".
 
