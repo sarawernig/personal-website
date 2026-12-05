@@ -1,7 +1,7 @@
 export const site = {
   name: 'Sara Wernig-Zorc',
   role: 'Senior postdoctoral researcher, Vienna',
-  tagline: 'Reading the epigenome of childhood cancer',
+  tagline: 'Reading the epigenome of pediatric cancer',
   summary:
     'At the intersection of bioinformatics, experimental molecular biology, biostatistics and clinical trial design.',
   identity:

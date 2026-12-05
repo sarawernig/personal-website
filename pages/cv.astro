@@ -1,0 +1,197 @@
+---
+import Base from '../layouts/Base.astro';
+
+const statement = [
+  'My passion is bridging the gap between basic and translational sciences, using my experience in molecular biology and experimental cancer research, strong coding skills (R, Python, bash) and in-depth knowledge of biostatistics and computational algorithms. I complemented my skills with extensive knowledge of clinical trial design, to drive my research from basic discovery to clinical benefit.',
+];
+
+const skills = [
+  'Bioinformatics: Python, R and bash; data analysis (scRNA/ATAC-seq, BS-seq, ChIP-seq and more); database management and SQL',
+  'Experimental molecular biology: stem cell work, mammalian cell culture, NGS library preparation, gene editing (transduction, transfection, overexpression, CRISPR, shRNA), qPCR, Western blot, flow cytometry, functional assays in cancer cells (scratch, migration, invasion, sphere and colony formation, proliferation and viability), processing patient samples for single cell and bulk sequencing',
+  'Biostatistics: linear mixed-effects models, multiple-testing correction, computational algorithms',
+  'Clinical trial design: trained in phase 1 to 3 trial design; certificate in study design and statistical analysis (Harvard Medical School)',
+  'Teaching and individual supervision of BSc, MSc and PhD students',
+];
+
+const experience = [
+  {
+    title: 'Computational Scientist | Senior Postdoctoral Researcher',
+    place: "St. Anna Children's Cancer Research Institute (CCRI), Taschner-Mandl lab",
+    dates: 'September 2025 – ongoing',
+    points: [
+      'Designed and performed the statistical analysis for the MapMet project, an exploratory imaging mass cytometry (IMC) study of primary tumor and bone marrow samples collected at defined timepoints in the SIOPEN/HR-NBL1 clinical trial.',
+      'Fitted linear mixed-effects models in R (lme4/lmerTest) to account for repeated and clustered measurements in group comparisons and compartment analyses.',
+      'Encoded tissue zones and tested spatial gradients using linear and quadratic contrasts. Controlled multiplicity with Bonferroni/Holm correction.',
+      'Supervised preprocessing of the IMC data by MSc and PhD students and integrated it into the analysis.',
+      "Received a research grant for analyzing data for the single cell pediatric atlas (scPCA) from Alex's Lemonade Stand Foundation (USA).",
+      'Associate PI tasks: supervision of PhD students, grant acquisition, budget oversight, yearly grant reports to FWF, and representation in the PI\'s absence.',
+      "Data management: the group's GitHub account, data server, raw data management and CREED data submission.",
+    ],
+  },
+  {
+    title: 'Postdoctoral Researcher',
+    place: "St. Anna Children's Cancer Research Institute (CCRI), Taschner-Mandl and Halbritter labs (joint position)",
+    dates: 'July 2022 – August 2025',
+    points: [
+      "Research on patient tumor samples in close collaboration with physicians at St. Anna Children's Hospital in Vienna.",
+      'Single cell analysis of RNA expression and chromatin accessibility of patient samples (R and Python).',
+      'DNA methylation analysis of patient tumor samples (bash and R).',
+      'Co-first author of a study on how neuroblastoma cells suppress natural killer (NK) cells in bone marrow metastases (Cell Mol Immunol, 2026). Performed the sequencing data analysis of single-cell data from patient bone marrow.',
+      'Analyzed computationally inferred maturation trajectories of bone marrow NK cells and discovered that, in ATRX-deleted neuroblastoma, they are stalled in maturation: they shift toward immunomodulatory states, lose their cytotoxic subsets and fail to acquire a cytotoxic identity.',
+      'Identified the ALCAM-CD6 ligand-receptor pair (CD6 on NK cells, ALCAM on the tumor cells) as the axis responsible for the suppression of NK cell killing, using ligand-receptor inference (MultiNicheNet).',
+      'My co-first author validated the axis in functional assays (cytotoxicity assays, ALCAM knockout and pharmacological blockade with an anti-ALCAM antibody): disrupting ALCAM restored NK cell cytotoxicity and cytokine release.',
+    ],
+  },
+  {
+    title: 'Doctoral Student',
+    place: 'University of Regensburg, Längst lab',
+    dates: 'March 2018 – June 2022',
+    points: [
+      'Research on nucleosome biochemical properties, including computational analysis of public MNase-seq, ChIP-seq, RNA-seq and GRO-seq datasets.',
+      'Developed nucMACC, a NextFlow pipeline for global discovery of nucleosome positions and their biochemical properties.',
+      'Research on the binding code of RNA:DNA triplexes, using MicroScale Thermophoresis, and developed a high-throughput competition assay for triplex binding affinities.',
+      'Research on gene regulation via RNA:DNA triplex formation, with knockdown experiments in human cancer cell lines and analysis of bulk RNA-seq and ATAC-seq data.',
+    ],
+  },
+  {
+    title: 'Bioinformatician | Research Associate',
+    place: 'University of Gothenburg, Kanduri lab',
+    dates: 'June 2015 – February 2018',
+    sub: [
+      'June 2016 – February 2018: Research associate',
+      'September 2015 – May 2016: Master thesis work',
+      'June 2015 – August 2015: Student researcher',
+    ],
+    points: [
+      'Received a research grant on "Modeling of Neuroblastoma tumor progression" from Assar Gabrielssons Fond (Sweden).',
+      'Research on DNA methylation and hydroxymethylation in chronic lymphocytic leukemia (MeDIP-seq and hMeDIP-seq analysis).',
+      'Research on the long non-coding RNAs CASC15 and Linc00340 in neuroblastoma, with experimental (CRISPR KO, qRT-PCR, cell culture) and computational work (bulk RNA-seq, DamID-seq, ChIP-seq, RIP-seq).',
+    ],
+  },
+  {
+    title: 'Student researcher',
+    place: 'National Institute of Chemistry, Anderluh lab',
+    dates: 'January 2012 – July 2012',
+    points: ['Research on pathogenic and nonpathogenic proteins in mycobacteria.'],
+  },
+];
+
+const education = [
+  ['Certificate in clinical trial study design and statistical analysis', 'Harvard Medical School, Boston, USA and online', 'October 2024 – October 2025'],
+  ['Doctoral degree (Dr. rer. nat.), Biochemistry and Bioinformatics', 'University of Regensburg, Germany', 'March 2018 – June 2022'],
+  ['Graduate school in Medical Bioinformatics', 'The Swedish National Graduate School, Stockholm, Sweden', 'March 2017 – March 2018'],
+  ['MSc, Systems biology and Genomics', 'University of Gothenburg, Sweden', 'August 2014 – June 2016'],
+  ['BSc, Biotechnology', 'University of Ljubljana, Slovenia, and Aberdeen, United Kingdom', 'October 2010 – June 2014'],
+];
+
+const memberships = [
+  ['2025-10 – ongoing', 'BM committee member'],
+  ['2024-04 – ongoing', 'SIOPEN member'],
+];
+
+const courses = [
+  ['2025-06', 'Course on clinical research in pediatric oncology (Princess Maxima, Netherlands)'],
+  ['2024-11', 'Workshop on human stem cells (IMBA Vienna, Austria)'],
+  ['2024-09', 'Course on supervision of PhD students (Medical University of Vienna, Austria)'],
+  ['2023-11', 'Course on predisposition to pediatric malignant diseases (Paris, France)'],
+  ['2023-01', 'Certificate on 10x Genomics single cell workflow'],
+  ['2022-10', 'Workshop on single cell epigenomics (SCOC, Germany)'],
+  ['2022-03', 'Course on pediatric oncology (Karolinska Institute, Sweden)'],
+  ['2019-03', 'Course on scientific writing (Regensburg, Germany)'],
+  ['2019-02', 'Course on advanced Python programming (Edinburgh, United Kingdom)'],
+  ['2018-08', 'Course on NGS experimental design (Regensburg, Germany)'],
+];
+
+const conferences = [
+  ['2026-01', 'SIOPEN Translational Research Meeting (oral presentation)'],
+  ['2025-05', 'ANR, Advances in Neuroblastoma Research (oral presentation, prize for best oral presentation)'],
+  ['2025-05', 'SIOPE (oral presentation, invited talk)'],
+  ['2025-02', 'SIOPEN Translational Research Meeting (oral presentation)'],
+  ['2021-06', 'EMBL Chromatin and Epigenetics conference (poster)'],
+  ['2019-10', 'EMBO RNP network dynamics in development and disease (poster)'],
+  ['2018-11', 'Keystone Symposia on DNA and RNA Methylation (poster)'],
+  ['2017-10', 'EMBL Cancer genomics conference (poster)'],
+];
+
+const review = [
+  ['2026 – ongoing', 'Expert evaluator for the European Commission, Marie Skłodowska-Curie Actions Postdoctoral Fellowships'],
+  ['2025 – ongoing', 'Reviewing editor for Springer Nature journals'],
+  ['2024 – ongoing', 'Regular reviewer for Nature Communications'],
+  ['2023 – ongoing', 'Regular reviewer for Clinical Epigenetics'],
+];
+
+const teaching = [
+  ['2024 – ongoing', 'Supervision of PhD students (junior supervisor, Medical University of Vienna)'],
+  ['2018 – 2022', 'Supervision of 11 BSc and MSc students, 2 weeks to 6 months each (University of Regensburg)'],
+  ['2017 – 2018', 'Teaching associate, practical lab and computational sessions for medical and pharmacy students (University of Gothenburg)'],
+];
+
+const awards = [
+  ['2025-05', 'Prize for the best oral presentation, ANR (Advances in Neuroblastoma Research)'],
+  ['2025', "Research grant for analyzing data for the single cell pediatric atlas (scPCA), Alex's Lemonade Stand Foundation (USA)"],
+  ['2017', 'Research grant on modeling of neuroblastoma tumor progression, Assar Gabrielssons Fond (Sweden)'],
+];
+
+const lists = [
+  ['Awards and grants', awards],
+  ['Memberships', memberships],
+  ['Peer review', review],
+  ['Teaching', teaching],
+  ['Courses and workshops', courses],
+  ['Conferences', conferences],
+];
+---
+<Base title="CV" description="Curriculum vitae of Sara Wernig-Zorc: experience, education, teaching, peer review and conferences.">
+  <h1 class="sr-only">CV</h1>
+  <section class="section">
+    <div class="wrap">
+      <h2>Profile</h2>
+      {statement.map((t) => <p>{t}</p>)}
+      <ul class="plain">{skills.map((s) => <li>{s}</li>)}</ul>
+
+      <h2>Experience</h2>
+      {experience.map((e) => (
+        <div class="entry">
+          <p class="dates">{e.dates}</p>
+          <h3>{e.title}</h3>
+          <p class="place">{e.place}</p>
+          {e.sub && <p class="place">{e.sub.map((s) => <>{s}<br /></>)}</p>}
+          <ul>{e.points.map((p) => <li>{p}</li>)}</ul>
+        </div>
+      ))}
+      <p class="place">Publications from these positions are listed on the <a href="/publications">Publications page</a>.</p>
+
+      <h2>Education</h2>
+      {education.map(([degree, place, dates]) => (
+        <div class="entry">
+          <p class="dates">{dates}</p>
+          <h3>{degree}</h3>
+          <p class="place">{place}</p>
+        </div>
+      ))}
+
+      {lists.map(([heading, rows]) => (
+        <>
+          <h2>{heading}</h2>
+          <table>
+            {rows.map(([when, what]) => <tr><td class="when">{when}</td><td>{what}</td></tr>)}
+          </table>
+        </>
+      ))}
+    </div>
+  </section>
+</Base>
+
+<style>
+  .entry { margin-bottom: 28px; }
+  .entry h3 { margin: 0; font-size: 18px; font-weight: 500; }
+  .dates { margin: 0 0 2px; font-size: 13px; color: #534ab7; }
+  .place { margin: 2px 0 8px; font-size: 14px; color: #555; }
+  .entry ul { margin: 8px 0 0; padding-left: 20px; }
+  .entry li { margin-bottom: 4px; }
+  .plain { padding-left: 20px; }
+  table { border-collapse: collapse; width: 100%; margin-bottom: 8px; }
+  td { padding: 8px 0; border-bottom: 1px solid #e4e2f5; vertical-align: top; }
+  td.when { width: 160px; font-size: 13px; color: #534ab7; padding-right: 12px; }
+  @media (max-width: 560px) { td.when { width: 110px; } }
+</style>

@@ -2,11 +2,19 @@
 import Base from '../layouts/Base.astro';
 import pubs from '../data/publications.json';
 
+import notes from '../data/pub-notes.json';
 import inPressAll from '../data/in-press.json';
 
 // Hide an in-press entry once the same title shows up in the PubMed list.
 const norm = (t) => t.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 40);
 const inPress = inPressAll.filter((e) => !pubs.some((p) => norm(p.title) === norm(e.title)));
+// Bold my own name in the author lists.
+const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const mine = (a, equal = []) => {
+  let t = esc(a);
+  for (const n of equal) t = t.replace(n, n + '*');
+  return t.replace(/Wernig-Zorc S/g, '<strong>Wernig-Zorc S</strong>');
+};
 const years = [...new Set(pubs.map((p) => p.year))];
 ---
 <Base title="Publications" description="Publications by Sara Wernig-Zorc, updated automatically from PubMed.">
@@ -21,7 +29,7 @@ const years = [...new Set(pubs.map((p) => p.year))];
             {inPress.map((e) => (
               <li>
                 <strong>{e.title}</strong><br />
-                <span class="authors">{e.authors}</span><br />
+                <span class="authors" set:html={mine(e.authors)} /><br />
                 <span class="journal">{e.journal} · {e.status}</span>
               </li>
             ))}
@@ -34,7 +42,8 @@ const years = [...new Set(pubs.map((p) => p.year))];
           {pubs.filter((p) => p.year === year).map((p) => (
             <li>
               <a href={`https://pubmed.ncbi.nlm.nih.gov/${p.pmid}/`}><strong set:html={p.title} /></a><br />
-              <span class="authors">{p.authors}</span><br />
+              <span class="authors" set:html={mine(p.authors, notes[p.pmid]?.equalContribution)} /><br />
+              {notes[p.pmid]?.equalContribution && <><span class="authors">* Co-first authors (equal contribution)</span><br /></>}
               <span class="journal">{p.journal}{p.doi && <> · <a href={`https://doi.org/${p.doi}`}>DOI</a></>}</span>
             </li>
           ))}
@@ -48,5 +57,6 @@ const years = [...new Set(pubs.map((p) => p.year))];
   .pubs { list-style: none; padding: 0; margin: 0 0 32px; }
   .pubs li { padding: 14px 0; border-bottom: 1px solid #e4e2f5; }
   .authors { font-size: 14px; color: #555; }
+  .authors :global(strong) { color: var(--ink); }
   .journal { font-size: 13px; color: #534ab7; }
 </style>
