@@ -23,6 +23,7 @@
   --light-text: #b7e3dc;
   --mint: #8fd3c8;
   --violet: #9a8cff;
+  --rose: #c9c0ff;
   --band: #f1eeff;
   --band-ink: #1e1b4b;
   --band-label: #5b4fc9;
@@ -47,9 +48,9 @@ header.nav { position: sticky; top: 0; z-index: 10; background: var(--ink); colo
 header.nav .wrap { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; gap: 8px; }
 header.nav .brand { font-weight: 700; font-size: 16px; text-decoration: none; }
 header.nav nav { display: flex; gap: 22px; font-size: 16px; font-weight: 600; }
-header.nav nav a { text-decoration: none; color: var(--mint); padding-bottom: 3px; border-bottom: 3px solid transparent; }
+header.nav nav a { text-decoration: none; color: var(--rose); padding-bottom: 3px; border-bottom: 3px solid transparent; }
 header.nav nav a:hover { color: #fff; }
-header.nav nav a.active { color: #fff; border-bottom-color: var(--violet); }
+header.nav nav a.active { color: #fff; border-bottom-color: #fff; }
 
 .hero { background: var(--hero); color: var(--light); padding: 72px 0 24px; }
 .eyebrow { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 12px; }
@@ -77,9 +78,9 @@ header.nav nav a.active { color: #fff; border-bottom-color: var(--violet); }
 .tile p { margin: 0; font-size: 13.5px; font-weight: 500; color: var(--ink); line-height: 1.45; }
 .more { margin: 24px 0 0; font-size: 15px; }
 .t-teal { background: #8fd3c8; }
-.t-purple { background: #a99dff; }
-.t-amber { background: #cf86b3; }
-.t-coral { background: #f2a65a; }
+.t-purple { background: #acc8ea; }
+.t-amber { background: #c9c0ff; }
+.t-coral { background: #c06aa0; }
 
 footer.foot { background: var(--ink); color: var(--light); padding: 28px 0; font-size: 14px; }
 footer.foot .wrap { display: flex; flex-wrap: wrap; gap: 20px; }
@@ -90,6 +91,6 @@ footer.foot a:hover { color: #fff; }
 
 .note { background: var(--band); color: var(--band-ink); border-radius: 12px; padding: 20px 22px; }
 
-.to-top { position: fixed; right: 24px; bottom: 24px; width: 44px; height: 44px; border-radius: 50%; background: var(--violet); color: var(--ink); display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 14px rgba(10, 44, 45, 0.3); z-index: 20; }
+.to-top { position: fixed; right: 24px; bottom: 24px; width: 44px; height: 44px; border-radius: 50%; background: #c9c0ff; color: var(--ink); display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 14px rgba(10, 44, 45, 0.3); z-index: 20; }
 .to-top[hidden] { display: none; }
-.to-top:hover { background: #b7acff; }
+.to-top:hover { background: #ddd7ff; }
