@@ -10,7 +10,7 @@ const inPress = inPressAll.filter((e) => !pubs.some((p) => norm(p.title) === nor
 const years = [...new Set(pubs.map((p) => p.year))];
 ---
 <Base title="Publications" description="Publications by Sara Wernig-Zorc, updated automatically from PubMed.">
-  <section class="page-head"><div class="wrap"><h1>Publications</h1></div></section>
+  <h1 class="sr-only">Publications</h1>
   <section class="section">
     <div class="wrap">
       {pubs.length === 0 && inPress.length === 0 && <div class="note">No publications loaded yet.</div>}

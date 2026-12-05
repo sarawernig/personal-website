@@ -7,7 +7,7 @@ export const site = {
   identity:
     'I study how chromatin state shapes the way cells respond to their environment, with a focus on development and pediatric cancer.',
   intro:
-    'My work sits where bioinformatics, experimental molecular biology, biostatistics and clinical trial design meet. I build computational methods, such as the nucMACC pipeline for finding structurally altered nucleosomes, and test questions at the bench. I analyze patient data in close collaboration with clinicians in Vienna, with rigorous statistics, so that questions from the lab can reach the clinic.',
+    'I build computational methods, such as the nucMACC pipeline for finding structurally altered nucleosomes, and test questions at the bench. I analyze patient data in close collaboration with clinicians in Vienna, with rigorous statistics, so that questions from the lab can reach the clinic.',
   // Shown as plain text, not a mailto link, to avoid spam scrapers.
   email: 'sara.wernig-zorc (at) ccri.at',
   affiliation: "St. Anna Children's Cancer Research Institute (CCRI), Vienna",

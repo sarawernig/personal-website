@@ -86,7 +86,10 @@ footer.foot .wrap { display: flex; flex-wrap: wrap; gap: 20px; }
 footer.foot a { text-decoration: none; color: var(--mint); }
 footer.foot a:hover { color: #fff; }
 
-.page-head { background: var(--hero); color: var(--light); padding: 56px 0; }
-.page-head h1 { font-family: var(--display); font-weight: 600; font-size: clamp(32px, 6vw, 48px); margin: 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 .note { background: var(--band); color: var(--band-ink); border-radius: 12px; padding: 20px 22px; }
+
+.to-top { position: fixed; right: 24px; bottom: 24px; width: 44px; height: 44px; border-radius: 50%; background: var(--violet); color: var(--ink); display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 14px rgba(10, 44, 45, 0.3); z-index: 20; }
+.to-top[hidden] { display: none; }
+.to-top:hover { background: #b7acff; }
